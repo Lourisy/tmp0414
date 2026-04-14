@@ -1,0 +1,64 @@
+2026-03-30 05:26:10,268 [INFO] Connecting to AR_droid server at localhost:5000...                                                                    
+2026-03-30 05:26:10,268 [INFO] Waiting for server at ws://localhost:5000...                                                                          
+2026-03-30 05:26:10,276 [INFO] Server metadata: {'image_resolution': [180, 320], 'needs_wrist_camera': True, 'n_external_cameras': 2, 'needs_stereo_c
+amera': False, 'needs_session_id': True, 'action_space': 'joint_position'}                                                                           
+2026-03-30 05:26:10,276 [INFO] Server config: PolicyServerConfig(image_resolution=[180, 320], needs_wrist_camera=True, n_external_cameras=2, needs_st
+ereo_camera=False, needs_session_id=True, action_space='joint_position')                                                                             
+2026-03-30 05:26:10,276 [INFO] Server configuration validated for AR_droid                                                                           
+2026-03-30 05:26:10,276 [INFO] Session ID: 227701aa-d44e-4b69-bb3a-69301be23d49                                                                      
+2026-03-30 05:26:10,276 [INFO] Loading real video frames from debug_image/ directory                                                                 
+2026-03-30 05:26:11,359 [INFO] Loaded observation/exterior_image_0_left: (419, 180, 320, 3)                                                          
+2026-03-30 05:26:12,086 [INFO] Loaded observation/exterior_image_1_left: (419, 180, 320, 3)                                                          
+2026-03-30 05:26:13,163 [INFO] Loaded observation/wrist_image_left: (419, 180, 320, 3)                                                               
+2026-03-30 05:26:13,163 [INFO] Total frames available: 419                                                                                           
+2026-03-30 05:26:13,163 [INFO] Frame schedule:                                                                                                       
+2026-03-30 05:26:13,163 [INFO]   Initial: [0]                                                                                                        
+2026-03-30 05:26:13,163 [INFO]   Chunk 0: [0, 7, 15, 23]                                                                                             
+2026-03-30 05:26:13,163 [INFO]   Chunk 1: [24, 31, 39, 47]                                                                                           
+2026-03-30 05:26:13,163 [INFO]   Chunk 2: [48, 55, 63, 71]                                                                                           
+2026-03-30 05:26:13,163 [INFO]   Chunk 3: [72, 79, 87, 95]                                                                                           
+2026-03-30 05:26:13,163 [INFO]   Chunk 4: [96, 103, 111, 119]                                                                                        
+2026-03-30 05:26:13,163 [INFO]   Chunk 5: [120, 127, 135, 143]                                                                                       
+2026-03-30 05:26:13,163 [INFO]   Chunk 6: [144, 151, 159, 167]                                                                                       
+2026-03-30 05:26:13,163 [INFO]   Chunk 7: [168, 175, 183, 191]                                                                                       
+2026-03-30 05:26:13,163 [INFO]   Chunk 8: [192, 199, 207, 215]                                                                                       
+2026-03-30 05:26:13,163 [INFO]   Chunk 9: [216, 223, 231, 239]                                                                                       
+2026-03-30 05:26:13,163 [INFO]   Chunk 10: [240, 247, 255, 263]                                                                                      
+2026-03-30 05:26:13,164 [INFO]   Chunk 11: [264, 271, 279, 287]                                                                                      
+2026-03-30 05:26:13,164 [INFO]   Chunk 12: [288, 295, 303, 311]                                                                                      
+2026-03-30 05:26:13,164 [INFO]   Chunk 13: [312, 319, 327, 335]                                                                                      
+2026-03-30 05:26:13,164 [INFO]   Chunk 14: [336, 343, 351, 359]                                                                                      
+2026-03-30 05:26:13,164 [INFO] === Initial: frame [0] ===                                                                                            
+2026-03-30 05:28:48,996 [INFO]   Action shape: (24, 8), range: [-0.1142, 0.6065], time: 155.83s                                                      
+2026-03-30 05:28:48,996 [INFO] === Chunk 0: frames [0, 7, 15, 23] ===                                                                                
+2026-03-30 05:29:52,009 [INFO]   Action shape: (24, 8), range: [-0.0102, 0.4520], time: 63.01s                                                       
+2026-03-30 05:29:52,009 [INFO] === Chunk 1: frames [24, 31, 39, 47] ===                                                                              
+2026-03-30 05:29:59,857 [INFO]   Action shape: (24, 8), range: [-0.0650, 0.2758], time: 7.85s                                                        
+2026-03-30 05:29:59,857 [INFO] === Chunk 2: frames [48, 55, 63, 71] ===                                                                              
+2026-03-30 05:30:07,471 [INFO]   Action shape: (24, 8), range: [-0.3052, 0.9414], time: 7.61s                                                        
+2026-03-30 05:30:07,471 [INFO] === Chunk 3: frames [72, 79, 87, 95] ===                                                                              
+2026-03-30 05:30:15,128 [INFO]   Action shape: (24, 8), range: [-0.0848, 0.9082], time: 7.66s                                                        
+2026-03-30 05:30:15,128 [INFO] === Chunk 4: frames [96, 103, 111, 119] ===                                                                           
+2026-03-30 05:30:21,975 [INFO]   Action shape: (24, 8), range: [-0.0376, 0.8828], time: 6.85s
+2026-03-30 05:30:21,975 [INFO] === Chunk 5: frames [120, 127, 135, 143] ===
+2026-03-30 05:30:29,202 [INFO]   Action shape: (24, 8), range: [-0.3325, 0.2445], time: 7.23s
+2026-03-30 05:30:29,202 [INFO] === Chunk 6: frames [144, 151, 159, 167] ===
+2026-03-30 05:30:36,845 [INFO]   Action shape: (24, 8), range: [-0.4010, 0.6631], time: 7.64s
+2026-03-30 05:30:36,845 [INFO] === Chunk 7: frames [168, 175, 183, 191] ===
+2026-03-30 05:30:43,264 [INFO]   Action shape: (24, 8), range: [-0.3642, 0.9727], time: 6.42s
+2026-03-30 05:30:43,265 [INFO] === Chunk 8: frames [192, 199, 207, 215] ===
+2026-03-30 05:30:50,071 [INFO]   Action shape: (24, 8), range: [-0.5953, 0.8945], time: 6.81s
+2026-03-30 05:30:50,071 [INFO] === Chunk 9: frames [216, 223, 231, 239] ===
+2026-03-30 05:30:57,270 [INFO]   Action shape: (24, 8), range: [-0.6720, 0.8730], time: 7.20s
+2026-03-30 05:30:57,270 [INFO] === Chunk 10: frames [240, 247, 255, 263] ===
+2026-03-30 05:31:04,872 [INFO]   Action shape: (24, 8), range: [-0.3435, 0.8672], time: 7.60s
+2026-03-30 05:31:04,872 [INFO] === Chunk 11: frames [264, 271, 279, 287] ===
+2026-03-30 05:31:11,317 [INFO]   Action shape: (24, 8), range: [-0.0767, 0.9043], time: 6.44s
+2026-03-30 05:31:11,318 [INFO] === Chunk 12: frames [288, 295, 303, 311] ===
+2026-03-30 05:31:18,138 [INFO]   Action shape: (24, 8), range: [-0.3189, 0.8828], time: 6.82s
+2026-03-30 05:31:18,139 [INFO] === Chunk 13: frames [312, 319, 327, 335] ===
+2026-03-30 05:31:25,339 [INFO]   Action shape: (24, 8), range: [-0.4831, 0.8789], time: 7.20s
+2026-03-30 05:31:25,339 [INFO] === Chunk 14: frames [336, 343, 351, 359] ===
+2026-03-30 05:31:32,947 [INFO]   Action shape: (24, 8), range: [-0.2226, 0.8633], time: 7.61s
+2026-03-30 05:31:32,947 [INFO] Sending reset to save video...
+2026-03-30 05:31:37,714 [INFO] Done.
